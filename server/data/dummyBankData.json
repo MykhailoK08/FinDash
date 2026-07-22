@@ -1,0 +1,1372 @@
+{
+  "accounts": [
+    {
+      "id": "acc_001",
+      "bankName": "Monzo Bank",
+      "accountNumber": "****4821",
+      "accountType": "Current",
+      "currency": "GBP",
+      "balance": 3245.67
+    },
+    {
+      "id": "acc_002",
+      "bankName": "Barclays",
+      "accountNumber": "****9053",
+      "accountType": "Savings",
+      "currency": "GBP",
+      "balance": 12890.5
+    }
+  ],
+  "transactions": [
+    {
+      "id": "txn_79",
+      "accountId": "acc_001",
+      "date": "2026-07-21",
+      "description": "Apple Store",
+      "category": "Shopping",
+      "amount": 84.89,
+      "type": "expense"
+    },
+    {
+      "id": "txn_131",
+      "accountId": "acc_001",
+      "date": "2026-07-19",
+      "description": "Trainline",
+      "category": "Travel",
+      "amount": 53.74,
+      "type": "expense"
+    },
+    {
+      "id": "txn_33",
+      "accountId": "acc_002",
+      "date": "2026-07-18",
+      "description": "Coursera",
+      "category": "Education",
+      "amount": 186.88,
+      "type": "expense"
+    },
+    {
+      "id": "txn_8",
+      "accountId": "acc_002",
+      "date": "2026-07-15",
+      "description": "Coursera",
+      "category": "Education",
+      "amount": 37.67,
+      "type": "expense"
+    },
+    {
+      "id": "txn_2",
+      "accountId": "acc_001",
+      "date": "2026-07-13",
+      "description": "National Rail",
+      "category": "Travel",
+      "amount": 10.4,
+      "type": "expense"
+    },
+    {
+      "id": "txn_5",
+      "accountId": "acc_001",
+      "date": "2026-07-12",
+      "description": "University Tuition",
+      "category": "Education",
+      "amount": 156.86,
+      "type": "expense"
+    },
+    {
+      "id": "txn_29",
+      "accountId": "acc_001",
+      "date": "2026-07-12",
+      "description": "Local GP Clinic",
+      "category": "Healthcare",
+      "amount": 249.98,
+      "type": "expense"
+    },
+    {
+      "id": "txn_31",
+      "accountId": "acc_001",
+      "date": "2026-07-10",
+      "description": "Superdrug",
+      "category": "Healthcare",
+      "amount": 107.36,
+      "type": "expense"
+    },
+    {
+      "id": "txn_114",
+      "accountId": "acc_001",
+      "date": "2026-07-10",
+      "description": "Bank Fee",
+      "category": "Other",
+      "amount": 193.27,
+      "type": "expense"
+    },
+    {
+      "id": "txn_141",
+      "accountId": "acc_002",
+      "date": "2026-07-10",
+      "description": "Amazon Books",
+      "category": "Education",
+      "amount": 113.48,
+      "type": "expense"
+    },
+    {
+      "id": "txn_45",
+      "accountId": "acc_002",
+      "date": "2026-07-05",
+      "description": "ASOS",
+      "category": "Shopping",
+      "amount": 32.58,
+      "type": "expense"
+    },
+    {
+      "id": "txn_128",
+      "accountId": "acc_002",
+      "date": "2026-07-05",
+      "description": "Pret A Manger",
+      "category": "Food",
+      "amount": 67.47,
+      "type": "expense"
+    },
+    {
+      "id": "txn_61",
+      "accountId": "acc_001",
+      "date": "2026-07-04",
+      "description": "Deliveroo",
+      "category": "Food",
+      "amount": 126.31,
+      "type": "expense"
+    },
+    {
+      "id": "txn_78",
+      "accountId": "acc_001",
+      "date": "2026-07-04",
+      "description": "Apple Store",
+      "category": "Shopping",
+      "amount": 98.74,
+      "type": "expense"
+    },
+    {
+      "id": "txn_7",
+      "accountId": "acc_002",
+      "date": "2026-07-03",
+      "description": "PlayStation Store",
+      "category": "Entertainment",
+      "amount": 96.31,
+      "type": "expense"
+    },
+    {
+      "id": "txn_102",
+      "accountId": "acc_002",
+      "date": "2026-07-03",
+      "description": "Spotify",
+      "category": "Entertainment",
+      "amount": 22.55,
+      "type": "expense"
+    },
+    {
+      "id": "txn_140",
+      "accountId": "acc_002",
+      "date": "2026-07-03",
+      "description": "Netflix",
+      "category": "Entertainment",
+      "amount": 227.35,
+      "type": "expense"
+    },
+    {
+      "id": "txn_36",
+      "accountId": "acc_001",
+      "date": "2026-06-29",
+      "description": "Amazon Books",
+      "category": "Education",
+      "amount": 178.75,
+      "type": "expense"
+    },
+    {
+      "id": "txn_salary_5",
+      "accountId": "acc_001",
+      "date": "2026-06-28",
+      "description": "Monthly Salary - Globex Ltd",
+      "category": "Salary",
+      "amount": 3042.95,
+      "type": "income"
+    },
+    {
+      "id": "txn_42",
+      "accountId": "acc_002",
+      "date": "2026-06-27",
+      "description": "Council Tax",
+      "category": "Bills",
+      "amount": 55,
+      "type": "expense"
+    },
+    {
+      "id": "txn_116",
+      "accountId": "acc_002",
+      "date": "2026-06-25",
+      "description": "Trainline",
+      "category": "Travel",
+      "amount": 152.72,
+      "type": "expense"
+    },
+    {
+      "id": "txn_108",
+      "accountId": "acc_002",
+      "date": "2026-06-24",
+      "description": "Pension Contribution",
+      "category": "Investment",
+      "amount": 376.32,
+      "type": "expense"
+    },
+    {
+      "id": "txn_47",
+      "accountId": "acc_002",
+      "date": "2026-06-22",
+      "description": "Amazon Books",
+      "category": "Education",
+      "amount": 130.61,
+      "type": "expense"
+    },
+    {
+      "id": "txn_59",
+      "accountId": "acc_002",
+      "date": "2026-06-22",
+      "description": "ATM Withdrawal",
+      "category": "Other",
+      "amount": 40,
+      "type": "expense"
+    },
+    {
+      "id": "txn_88",
+      "accountId": "acc_001",
+      "date": "2026-06-21",
+      "description": "Trading 212",
+      "category": "Investment",
+      "amount": 190.04,
+      "type": "expense"
+    },
+    {
+      "id": "txn_9",
+      "accountId": "acc_002",
+      "date": "2026-06-20",
+      "description": "Superdrug",
+      "category": "Healthcare",
+      "amount": 84.1,
+      "type": "expense"
+    },
+    {
+      "id": "txn_10",
+      "accountId": "acc_002",
+      "date": "2026-06-20",
+      "description": "Shell Petrol Station",
+      "category": "Travel",
+      "amount": 17.16,
+      "type": "expense"
+    },
+    {
+      "id": "txn_41",
+      "accountId": "acc_002",
+      "date": "2026-06-20",
+      "description": "EE Mobile",
+      "category": "Bills",
+      "amount": 142.14,
+      "type": "expense"
+    },
+    {
+      "id": "txn_27",
+      "accountId": "acc_001",
+      "date": "2026-06-19",
+      "description": "Amazon Books",
+      "category": "Education",
+      "amount": 79.96,
+      "type": "expense"
+    },
+    {
+      "id": "txn_107",
+      "accountId": "acc_001",
+      "date": "2026-06-19",
+      "description": "ATM Withdrawal",
+      "category": "Other",
+      "amount": 208.97,
+      "type": "expense"
+    },
+    {
+      "id": "txn_118",
+      "accountId": "acc_001",
+      "date": "2026-06-16",
+      "description": "Amazon UK",
+      "category": "Shopping",
+      "amount": 230.52,
+      "type": "expense"
+    },
+    {
+      "id": "txn_55",
+      "accountId": "acc_002",
+      "date": "2026-06-12",
+      "description": "Deliveroo",
+      "category": "Food",
+      "amount": 223.71,
+      "type": "expense"
+    },
+    {
+      "id": "txn_97",
+      "accountId": "acc_001",
+      "date": "2026-06-11",
+      "description": "NHS Dental",
+      "category": "Healthcare",
+      "amount": 50.96,
+      "type": "expense"
+    },
+    {
+      "id": "txn_113",
+      "accountId": "acc_002",
+      "date": "2026-06-11",
+      "description": "University Tuition",
+      "category": "Education",
+      "amount": 50.9,
+      "type": "expense"
+    },
+    {
+      "id": "txn_0",
+      "accountId": "acc_002",
+      "date": "2026-06-10",
+      "description": "Zara",
+      "category": "Shopping",
+      "amount": 170.96,
+      "type": "expense"
+    },
+    {
+      "id": "txn_72",
+      "accountId": "acc_002",
+      "date": "2026-06-10",
+      "description": "British Airways",
+      "category": "Travel",
+      "amount": 101.6,
+      "type": "expense"
+    },
+    {
+      "id": "txn_32",
+      "accountId": "acc_001",
+      "date": "2026-06-08",
+      "description": "Trading 212",
+      "category": "Investment",
+      "amount": 275.31,
+      "type": "expense"
+    },
+    {
+      "id": "txn_38",
+      "accountId": "acc_001",
+      "date": "2026-06-07",
+      "description": "Sainsburys",
+      "category": "Food",
+      "amount": 61.86,
+      "type": "expense"
+    },
+    {
+      "id": "txn_122",
+      "accountId": "acc_002",
+      "date": "2026-06-05",
+      "description": "Udemy",
+      "category": "Education",
+      "amount": 7.64,
+      "type": "expense"
+    },
+    {
+      "id": "txn_48",
+      "accountId": "acc_001",
+      "date": "2026-06-04",
+      "description": "Sky Broadband",
+      "category": "Bills",
+      "amount": 43.4,
+      "type": "expense"
+    },
+    {
+      "id": "txn_17",
+      "accountId": "acc_002",
+      "date": "2026-06-03",
+      "description": "Shell Petrol Station",
+      "category": "Travel",
+      "amount": 7.29,
+      "type": "expense"
+    },
+    {
+      "id": "txn_99",
+      "accountId": "acc_002",
+      "date": "2026-06-03",
+      "description": "Spotify",
+      "category": "Entertainment",
+      "amount": 79.49,
+      "type": "expense"
+    },
+    {
+      "id": "txn_121",
+      "accountId": "acc_001",
+      "date": "2026-06-03",
+      "description": "Netflix",
+      "category": "Entertainment",
+      "amount": 226.98,
+      "type": "expense"
+    },
+    {
+      "id": "txn_95",
+      "accountId": "acc_001",
+      "date": "2026-06-02",
+      "description": "National Rail",
+      "category": "Travel",
+      "amount": 159.54,
+      "type": "expense"
+    },
+    {
+      "id": "txn_4",
+      "accountId": "acc_001",
+      "date": "2026-05-31",
+      "description": "ATM Withdrawal",
+      "category": "Other",
+      "amount": 69.71,
+      "type": "expense"
+    },
+    {
+      "id": "txn_119",
+      "accountId": "acc_002",
+      "date": "2026-05-30",
+      "description": "Deliveroo",
+      "category": "Food",
+      "amount": 37.2,
+      "type": "expense"
+    },
+    {
+      "id": "txn_134",
+      "accountId": "acc_001",
+      "date": "2026-05-30",
+      "description": "Local GP Clinic",
+      "category": "Healthcare",
+      "amount": 218.01,
+      "type": "expense"
+    },
+    {
+      "id": "txn_salary_4",
+      "accountId": "acc_001",
+      "date": "2026-05-28",
+      "description": "Acme Corp Payroll",
+      "category": "Salary",
+      "amount": 3303.79,
+      "type": "income"
+    },
+    {
+      "id": "txn_30",
+      "accountId": "acc_001",
+      "date": "2026-05-28",
+      "description": "Vanguard ISA",
+      "category": "Investment",
+      "amount": 312.64,
+      "type": "expense"
+    },
+    {
+      "id": "txn_52",
+      "accountId": "acc_002",
+      "date": "2026-05-28",
+      "description": "PlayStation Store",
+      "category": "Entertainment",
+      "amount": 158.67,
+      "type": "expense"
+    },
+    {
+      "id": "txn_85",
+      "accountId": "acc_001",
+      "date": "2026-05-28",
+      "description": "Udemy",
+      "category": "Education",
+      "amount": 138.12,
+      "type": "expense"
+    },
+    {
+      "id": "txn_64",
+      "accountId": "acc_001",
+      "date": "2026-05-26",
+      "description": "John Lewis",
+      "category": "Shopping",
+      "amount": 219.98,
+      "type": "expense"
+    },
+    {
+      "id": "txn_57",
+      "accountId": "acc_002",
+      "date": "2026-05-25",
+      "description": "Pension Contribution",
+      "category": "Investment",
+      "amount": 116.18,
+      "type": "expense"
+    },
+    {
+      "id": "txn_138",
+      "accountId": "acc_002",
+      "date": "2026-05-23",
+      "description": "IKEA",
+      "category": "Shopping",
+      "amount": 216.73,
+      "type": "expense"
+    },
+    {
+      "id": "txn_50",
+      "accountId": "acc_002",
+      "date": "2026-05-22",
+      "description": "Amazon Books",
+      "category": "Education",
+      "amount": 219.73,
+      "type": "expense"
+    },
+    {
+      "id": "txn_132",
+      "accountId": "acc_001",
+      "date": "2026-05-20",
+      "description": "Boots Pharmacy",
+      "category": "Healthcare",
+      "amount": 16.87,
+      "type": "expense"
+    },
+    {
+      "id": "txn_137",
+      "accountId": "acc_001",
+      "date": "2026-05-17",
+      "description": "EE Mobile",
+      "category": "Bills",
+      "amount": 86.08,
+      "type": "expense"
+    },
+    {
+      "id": "txn_80",
+      "accountId": "acc_001",
+      "date": "2026-05-16",
+      "description": "Coursera",
+      "category": "Education",
+      "amount": 169.73,
+      "type": "expense"
+    },
+    {
+      "id": "txn_143",
+      "accountId": "acc_002",
+      "date": "2026-05-16",
+      "description": "Coursera",
+      "category": "Education",
+      "amount": 236.04,
+      "type": "expense"
+    },
+    {
+      "id": "txn_76",
+      "accountId": "acc_001",
+      "date": "2026-05-13",
+      "description": "EE Mobile",
+      "category": "Bills",
+      "amount": 68.97,
+      "type": "expense"
+    },
+    {
+      "id": "txn_109",
+      "accountId": "acc_001",
+      "date": "2026-05-13",
+      "description": "British Gas",
+      "category": "Bills",
+      "amount": 37.87,
+      "type": "expense"
+    },
+    {
+      "id": "txn_40",
+      "accountId": "acc_001",
+      "date": "2026-05-11",
+      "description": "Miscellaneous",
+      "category": "Other",
+      "amount": 66.52,
+      "type": "expense"
+    },
+    {
+      "id": "txn_49",
+      "accountId": "acc_002",
+      "date": "2026-05-09",
+      "description": "National Rail",
+      "category": "Travel",
+      "amount": 22.48,
+      "type": "expense"
+    },
+    {
+      "id": "txn_139",
+      "accountId": "acc_002",
+      "date": "2026-05-09",
+      "description": "ASOS",
+      "category": "Shopping",
+      "amount": 182.65,
+      "type": "expense"
+    },
+    {
+      "id": "txn_24",
+      "accountId": "acc_001",
+      "date": "2026-05-07",
+      "description": "Trading 212",
+      "category": "Investment",
+      "amount": 268.73,
+      "type": "expense"
+    },
+    {
+      "id": "txn_93",
+      "accountId": "acc_001",
+      "date": "2026-05-07",
+      "description": "Miscellaneous",
+      "category": "Other",
+      "amount": 118.32,
+      "type": "expense"
+    },
+    {
+      "id": "txn_26",
+      "accountId": "acc_001",
+      "date": "2026-05-06",
+      "description": "Sainsburys",
+      "category": "Food",
+      "amount": 97.71,
+      "type": "expense"
+    },
+    {
+      "id": "txn_3",
+      "accountId": "acc_002",
+      "date": "2026-05-05",
+      "description": "Thames Water",
+      "category": "Bills",
+      "amount": 166.32,
+      "type": "expense"
+    },
+    {
+      "id": "txn_60",
+      "accountId": "acc_001",
+      "date": "2026-05-05",
+      "description": "Boots Pharmacy",
+      "category": "Healthcare",
+      "amount": 223.93,
+      "type": "expense"
+    },
+    {
+      "id": "txn_112",
+      "accountId": "acc_002",
+      "date": "2026-05-05",
+      "description": "Council Tax",
+      "category": "Bills",
+      "amount": 61.69,
+      "type": "expense"
+    },
+    {
+      "id": "txn_75",
+      "accountId": "acc_002",
+      "date": "2026-05-02",
+      "description": "Bank Fee",
+      "category": "Other",
+      "amount": 219.51,
+      "type": "expense"
+    },
+    {
+      "id": "txn_115",
+      "accountId": "acc_002",
+      "date": "2026-05-02",
+      "description": "Pension Contribution",
+      "category": "Investment",
+      "amount": 377.55,
+      "type": "expense"
+    },
+    {
+      "id": "txn_96",
+      "accountId": "acc_001",
+      "date": "2026-04-29",
+      "description": "Zara",
+      "category": "Shopping",
+      "amount": 82.13,
+      "type": "expense"
+    },
+    {
+      "id": "txn_105",
+      "accountId": "acc_001",
+      "date": "2026-04-29",
+      "description": "Local GP Clinic",
+      "category": "Healthcare",
+      "amount": 178.38,
+      "type": "expense"
+    },
+    {
+      "id": "txn_salary_3",
+      "accountId": "acc_001",
+      "date": "2026-04-28",
+      "description": "Acme Corp Payroll",
+      "category": "Salary",
+      "amount": 3376.91,
+      "type": "income"
+    },
+    {
+      "id": "txn_54",
+      "accountId": "acc_002",
+      "date": "2026-04-27",
+      "description": "Zara",
+      "category": "Shopping",
+      "amount": 249.2,
+      "type": "expense"
+    },
+    {
+      "id": "txn_101",
+      "accountId": "acc_002",
+      "date": "2026-04-26",
+      "description": "Amazon UK",
+      "category": "Shopping",
+      "amount": 46.51,
+      "type": "expense"
+    },
+    {
+      "id": "txn_20",
+      "accountId": "acc_001",
+      "date": "2026-04-23",
+      "description": "Amazon Books",
+      "category": "Education",
+      "amount": 76.39,
+      "type": "expense"
+    },
+    {
+      "id": "txn_43",
+      "accountId": "acc_002",
+      "date": "2026-04-21",
+      "description": "Cineworld",
+      "category": "Entertainment",
+      "amount": 109.96,
+      "type": "expense"
+    },
+    {
+      "id": "txn_63",
+      "accountId": "acc_001",
+      "date": "2026-04-19",
+      "description": "Coursera",
+      "category": "Education",
+      "amount": 117.18,
+      "type": "expense"
+    },
+    {
+      "id": "txn_94",
+      "accountId": "acc_001",
+      "date": "2026-04-17",
+      "description": "Pret A Manger",
+      "category": "Food",
+      "amount": 33.16,
+      "type": "expense"
+    },
+    {
+      "id": "txn_127",
+      "accountId": "acc_002",
+      "date": "2026-04-16",
+      "description": "Trainline",
+      "category": "Travel",
+      "amount": 242.41,
+      "type": "expense"
+    },
+    {
+      "id": "txn_129",
+      "accountId": "acc_002",
+      "date": "2026-04-16",
+      "description": "Miscellaneous",
+      "category": "Other",
+      "amount": 214.05,
+      "type": "expense"
+    },
+    {
+      "id": "txn_16",
+      "accountId": "acc_001",
+      "date": "2026-04-14",
+      "description": "PlayStation Store",
+      "category": "Entertainment",
+      "amount": 214.05,
+      "type": "expense"
+    },
+    {
+      "id": "txn_86",
+      "accountId": "acc_002",
+      "date": "2026-04-03",
+      "description": "Coursera",
+      "category": "Education",
+      "amount": 67.33,
+      "type": "expense"
+    },
+    {
+      "id": "txn_87",
+      "accountId": "acc_001",
+      "date": "2026-04-02",
+      "description": "Miscellaneous",
+      "category": "Other",
+      "amount": 125.33,
+      "type": "expense"
+    },
+    {
+      "id": "txn_133",
+      "accountId": "acc_002",
+      "date": "2026-03-30",
+      "description": "Vanguard ISA",
+      "category": "Investment",
+      "amount": 289.31,
+      "type": "expense"
+    },
+    {
+      "id": "txn_salary_2",
+      "accountId": "acc_001",
+      "date": "2026-03-28",
+      "description": "Monthly Salary - Globex Ltd",
+      "category": "Salary",
+      "amount": 2874.79,
+      "type": "income"
+    },
+    {
+      "id": "txn_35",
+      "accountId": "acc_002",
+      "date": "2026-03-27",
+      "description": "British Gas",
+      "category": "Bills",
+      "amount": 101.99,
+      "type": "expense"
+    },
+    {
+      "id": "txn_23",
+      "accountId": "acc_001",
+      "date": "2026-03-25",
+      "description": "Boots Pharmacy",
+      "category": "Healthcare",
+      "amount": 13.66,
+      "type": "expense"
+    },
+    {
+      "id": "txn_120",
+      "accountId": "acc_001",
+      "date": "2026-03-25",
+      "description": "Coursera",
+      "category": "Education",
+      "amount": 145.65,
+      "type": "expense"
+    },
+    {
+      "id": "txn_1",
+      "accountId": "acc_002",
+      "date": "2026-03-24",
+      "description": "National Rail",
+      "category": "Travel",
+      "amount": 138.58,
+      "type": "expense"
+    },
+    {
+      "id": "txn_92",
+      "accountId": "acc_001",
+      "date": "2026-03-24",
+      "description": "Transfer to Savings",
+      "category": "Other",
+      "amount": 219.07,
+      "type": "expense"
+    },
+    {
+      "id": "txn_123",
+      "accountId": "acc_002",
+      "date": "2026-03-23",
+      "description": "British Airways",
+      "category": "Travel",
+      "amount": 182.49,
+      "type": "expense"
+    },
+    {
+      "id": "txn_70",
+      "accountId": "acc_001",
+      "date": "2026-03-20",
+      "description": "Amazon Books",
+      "category": "Education",
+      "amount": 153.16,
+      "type": "expense"
+    },
+    {
+      "id": "txn_22",
+      "accountId": "acc_002",
+      "date": "2026-03-18",
+      "description": "Pension Contribution",
+      "category": "Investment",
+      "amount": 158.92,
+      "type": "expense"
+    },
+    {
+      "id": "txn_46",
+      "accountId": "acc_002",
+      "date": "2026-03-18",
+      "description": "Zara",
+      "category": "Shopping",
+      "amount": 155.04,
+      "type": "expense"
+    },
+    {
+      "id": "txn_68",
+      "accountId": "acc_001",
+      "date": "2026-03-17",
+      "description": "Amazon Books",
+      "category": "Education",
+      "amount": 215.07,
+      "type": "expense"
+    },
+    {
+      "id": "txn_6",
+      "accountId": "acc_001",
+      "date": "2026-03-16",
+      "description": "Council Tax",
+      "category": "Bills",
+      "amount": 45.96,
+      "type": "expense"
+    },
+    {
+      "id": "txn_91",
+      "accountId": "acc_001",
+      "date": "2026-03-16",
+      "description": "Deliveroo",
+      "category": "Food",
+      "amount": 101.54,
+      "type": "expense"
+    },
+    {
+      "id": "txn_142",
+      "accountId": "acc_001",
+      "date": "2026-03-15",
+      "description": "Deliveroo",
+      "category": "Food",
+      "amount": 140.96,
+      "type": "expense"
+    },
+    {
+      "id": "txn_66",
+      "accountId": "acc_002",
+      "date": "2026-03-14",
+      "description": "Udemy",
+      "category": "Education",
+      "amount": 27.47,
+      "type": "expense"
+    },
+    {
+      "id": "txn_28",
+      "accountId": "acc_002",
+      "date": "2026-03-09",
+      "description": "Council Tax",
+      "category": "Bills",
+      "amount": 142.92,
+      "type": "expense"
+    },
+    {
+      "id": "txn_37",
+      "accountId": "acc_001",
+      "date": "2026-03-09",
+      "description": "Apple Store",
+      "category": "Shopping",
+      "amount": 225.03,
+      "type": "expense"
+    },
+    {
+      "id": "txn_111",
+      "accountId": "acc_001",
+      "date": "2026-03-09",
+      "description": "Shell Petrol Station",
+      "category": "Travel",
+      "amount": 47.64,
+      "type": "expense"
+    },
+    {
+      "id": "txn_90",
+      "accountId": "acc_001",
+      "date": "2026-03-08",
+      "description": "University Tuition",
+      "category": "Education",
+      "amount": 144.95,
+      "type": "expense"
+    },
+    {
+      "id": "txn_98",
+      "accountId": "acc_002",
+      "date": "2026-03-08",
+      "description": "Trading 212",
+      "category": "Investment",
+      "amount": 244.91,
+      "type": "expense"
+    },
+    {
+      "id": "txn_15",
+      "accountId": "acc_001",
+      "date": "2026-03-06",
+      "description": "Vanguard ISA",
+      "category": "Investment",
+      "amount": 274.69,
+      "type": "expense"
+    },
+    {
+      "id": "txn_34",
+      "accountId": "acc_001",
+      "date": "2026-03-06",
+      "description": "British Gas",
+      "category": "Bills",
+      "amount": 38.52,
+      "type": "expense"
+    },
+    {
+      "id": "txn_136",
+      "accountId": "acc_001",
+      "date": "2026-03-05",
+      "description": "Apple Store",
+      "category": "Shopping",
+      "amount": 124.14,
+      "type": "expense"
+    },
+    {
+      "id": "txn_130",
+      "accountId": "acc_001",
+      "date": "2026-03-04",
+      "description": "Pret A Manger",
+      "category": "Food",
+      "amount": 10.76,
+      "type": "expense"
+    },
+    {
+      "id": "txn_salary_1",
+      "accountId": "acc_001",
+      "date": "2026-02-28",
+      "description": "Monthly Salary - Globex Ltd",
+      "category": "Salary",
+      "amount": 3071.79,
+      "type": "income"
+    },
+    {
+      "id": "txn_77",
+      "accountId": "acc_001",
+      "date": "2026-02-28",
+      "description": "Council Tax",
+      "category": "Bills",
+      "amount": 155.64,
+      "type": "expense"
+    },
+    {
+      "id": "txn_100",
+      "accountId": "acc_001",
+      "date": "2026-02-28",
+      "description": "Spotify",
+      "category": "Entertainment",
+      "amount": 236.1,
+      "type": "expense"
+    },
+    {
+      "id": "txn_126",
+      "accountId": "acc_002",
+      "date": "2026-02-28",
+      "description": "Transfer to Savings",
+      "category": "Other",
+      "amount": 239.2,
+      "type": "expense"
+    },
+    {
+      "id": "txn_117",
+      "accountId": "acc_002",
+      "date": "2026-02-25",
+      "description": "ATM Withdrawal",
+      "category": "Other",
+      "amount": 30.34,
+      "type": "expense"
+    },
+    {
+      "id": "txn_110",
+      "accountId": "acc_002",
+      "date": "2026-02-22",
+      "description": "Waitrose",
+      "category": "Food",
+      "amount": 209.29,
+      "type": "expense"
+    },
+    {
+      "id": "txn_135",
+      "accountId": "acc_001",
+      "date": "2026-02-22",
+      "description": "National Rail",
+      "category": "Travel",
+      "amount": 11.95,
+      "type": "expense"
+    },
+    {
+      "id": "txn_62",
+      "accountId": "acc_002",
+      "date": "2026-02-20",
+      "description": "Spotify",
+      "category": "Entertainment",
+      "amount": 88.41,
+      "type": "expense"
+    },
+    {
+      "id": "txn_73",
+      "accountId": "acc_002",
+      "date": "2026-02-20",
+      "description": "Shell Petrol Station",
+      "category": "Travel",
+      "amount": 217.62,
+      "type": "expense"
+    },
+    {
+      "id": "txn_21",
+      "accountId": "acc_001",
+      "date": "2026-02-19",
+      "description": "Sainsburys",
+      "category": "Food",
+      "amount": 174.13,
+      "type": "expense"
+    },
+    {
+      "id": "txn_124",
+      "accountId": "acc_002",
+      "date": "2026-02-18",
+      "description": "Steam Games",
+      "category": "Entertainment",
+      "amount": 47.14,
+      "type": "expense"
+    },
+    {
+      "id": "txn_19",
+      "accountId": "acc_002",
+      "date": "2026-02-17",
+      "description": "Deliveroo",
+      "category": "Food",
+      "amount": 106.09,
+      "type": "expense"
+    },
+    {
+      "id": "txn_44",
+      "accountId": "acc_001",
+      "date": "2026-02-16",
+      "description": "Thames Water",
+      "category": "Bills",
+      "amount": 166.09,
+      "type": "expense"
+    },
+    {
+      "id": "txn_84",
+      "accountId": "acc_001",
+      "date": "2026-02-15",
+      "description": "Coursera",
+      "category": "Education",
+      "amount": 150.42,
+      "type": "expense"
+    },
+    {
+      "id": "txn_13",
+      "accountId": "acc_002",
+      "date": "2026-02-13",
+      "description": "Council Tax",
+      "category": "Bills",
+      "amount": 146.69,
+      "type": "expense"
+    },
+    {
+      "id": "txn_58",
+      "accountId": "acc_002",
+      "date": "2026-02-13",
+      "description": "Shell Petrol Station",
+      "category": "Travel",
+      "amount": 52.47,
+      "type": "expense"
+    },
+    {
+      "id": "txn_74",
+      "accountId": "acc_002",
+      "date": "2026-02-10",
+      "description": "Netflix",
+      "category": "Entertainment",
+      "amount": 131.88,
+      "type": "expense"
+    },
+    {
+      "id": "txn_71",
+      "accountId": "acc_001",
+      "date": "2026-02-09",
+      "description": "National Rail",
+      "category": "Travel",
+      "amount": 22.85,
+      "type": "expense"
+    },
+    {
+      "id": "txn_18",
+      "accountId": "acc_001",
+      "date": "2026-02-07",
+      "description": "Local GP Clinic",
+      "category": "Healthcare",
+      "amount": 127.22,
+      "type": "expense"
+    },
+    {
+      "id": "txn_11",
+      "accountId": "acc_002",
+      "date": "2026-02-06",
+      "description": "Local Cafe",
+      "category": "Food",
+      "amount": 88.57,
+      "type": "expense"
+    },
+    {
+      "id": "txn_106",
+      "accountId": "acc_001",
+      "date": "2026-02-05",
+      "description": "British Gas",
+      "category": "Bills",
+      "amount": 35.94,
+      "type": "expense"
+    },
+    {
+      "id": "txn_14",
+      "accountId": "acc_001",
+      "date": "2026-02-04",
+      "description": "Vanguard ISA",
+      "category": "Investment",
+      "amount": 74.37,
+      "type": "expense"
+    },
+    {
+      "id": "txn_51",
+      "accountId": "acc_001",
+      "date": "2026-02-03",
+      "description": "Uber",
+      "category": "Travel",
+      "amount": 12.35,
+      "type": "expense"
+    },
+    {
+      "id": "txn_65",
+      "accountId": "acc_002",
+      "date": "2026-02-03",
+      "description": "John Lewis",
+      "category": "Shopping",
+      "amount": 30.92,
+      "type": "expense"
+    },
+    {
+      "id": "txn_56",
+      "accountId": "acc_002",
+      "date": "2026-02-02",
+      "description": "Boots Pharmacy",
+      "category": "Healthcare",
+      "amount": 174.15,
+      "type": "expense"
+    },
+    {
+      "id": "txn_69",
+      "accountId": "acc_002",
+      "date": "2026-02-02",
+      "description": "Bank Fee",
+      "category": "Other",
+      "amount": 203.49,
+      "type": "expense"
+    },
+    {
+      "id": "txn_82",
+      "accountId": "acc_001",
+      "date": "2026-01-31",
+      "description": "Udemy",
+      "category": "Education",
+      "amount": 18.47,
+      "type": "expense"
+    },
+    {
+      "id": "txn_125",
+      "accountId": "acc_001",
+      "date": "2026-01-29",
+      "description": "Shell Petrol Station",
+      "category": "Travel",
+      "amount": 190.69,
+      "type": "expense"
+    },
+    {
+      "id": "txn_salary_0",
+      "accountId": "acc_001",
+      "date": "2026-01-28",
+      "description": "Acme Corp Payroll",
+      "category": "Salary",
+      "amount": 3245.46,
+      "type": "income"
+    },
+    {
+      "id": "txn_25",
+      "accountId": "acc_002",
+      "date": "2026-01-28",
+      "description": "Boots Pharmacy",
+      "category": "Healthcare",
+      "amount": 9.35,
+      "type": "expense"
+    },
+    {
+      "id": "txn_103",
+      "accountId": "acc_001",
+      "date": "2026-01-28",
+      "description": "Trading 212",
+      "category": "Investment",
+      "amount": 79.42,
+      "type": "expense"
+    },
+    {
+      "id": "txn_89",
+      "accountId": "acc_001",
+      "date": "2026-01-27",
+      "description": "Local GP Clinic",
+      "category": "Healthcare",
+      "amount": 159.07,
+      "type": "expense"
+    },
+    {
+      "id": "txn_39",
+      "accountId": "acc_002",
+      "date": "2026-01-26",
+      "description": "Bank Fee",
+      "category": "Other",
+      "amount": 223.87,
+      "type": "expense"
+    },
+    {
+      "id": "txn_81",
+      "accountId": "acc_001",
+      "date": "2026-01-25",
+      "description": "Apple Store",
+      "category": "Shopping",
+      "amount": 143.51,
+      "type": "expense"
+    },
+    {
+      "id": "txn_12",
+      "accountId": "acc_001",
+      "date": "2026-01-23",
+      "description": "Pension Contribution",
+      "category": "Investment",
+      "amount": 53.81,
+      "type": "expense"
+    },
+    {
+      "id": "txn_83",
+      "accountId": "acc_002",
+      "date": "2026-01-23",
+      "description": "Miscellaneous",
+      "category": "Other",
+      "amount": 56.56,
+      "type": "expense"
+    },
+    {
+      "id": "txn_53",
+      "accountId": "acc_002",
+      "date": "2026-01-22",
+      "description": "Shell Petrol Station",
+      "category": "Travel",
+      "amount": 148.78,
+      "type": "expense"
+    },
+    {
+      "id": "txn_67",
+      "accountId": "acc_001",
+      "date": "2026-01-22",
+      "description": "Vanguard ISA",
+      "category": "Investment",
+      "amount": 195.25,
+      "type": "expense"
+    },
+    {
+      "id": "txn_104",
+      "accountId": "acc_002",
+      "date": "2026-01-22",
+      "description": "Boots Pharmacy",
+      "category": "Healthcare",
+      "amount": 172.77,
+      "type": "expense"
+    }
+  ]
+}

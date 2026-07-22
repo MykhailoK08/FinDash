@@ -2,8 +2,7 @@ const asyncHandler = require('express-async-handler');
 const Account = require('../models/Account');
 
 // @desc    Get all accounts for logged-in user
-// @route   GET /api/accounts
-// @access  Private
+
 const getAccounts = asyncHandler(async (req, res) => {
   const accounts = await Account.find({ userId: req.user._id }).sort({ createdAt: -1 });
   res.status(200).json({ success: true, count: accounts.length, accounts });
